@@ -1,0 +1,14 @@
+CONFIDENTIAL LEGAL INSTRUMENT
+MASTER SERVICES AGREEMENT
+BETWEEN: Global Legal Solutions LLC ("Provider")
+AND: Acme Corp International ("Client")
+EFFECTIVE DATE: September 11, 2026
+
+1. SCOPE OF SERVICES
+Provider shall provide legal discovery, document curation, and forensic investigation services as requested by Client.
+
+2. CONFIDENTIALITY & PRIVILEGE
+All documents, notes, work products, and forensic artifacts are strictly privileged and confidential.
+
+3. GOVERNING LAW
+This agreement shall be governed by the laws of the State of Delaware.

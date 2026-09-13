@@ -1,0 +1,8 @@
+/* Responsive helper overrides for print and mobile layout */
+
+@media print {
+  body {
+    background: white !important;
+    color: black !important;
+  }
+}
